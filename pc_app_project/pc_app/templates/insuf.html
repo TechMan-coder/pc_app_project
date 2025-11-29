@@ -1,0 +1,37 @@
+{%extends 'base.html'%}
+
+{%block title%}insufficient funds{%endblock%}
+
+{%block content%}
+<style>
+body{
+  background-color:black;
+  background-image: url('/static/giff.jpeg');
+  background-repeat: no-repeat;
+  background-size: 100% 30%;
+  background-attachment:fixed;
+}
+
+a {
+background-color:purple;
+border-radius:5px;
+font-size:12px;
+text-decoration:none;
+}
+
+p {
+background-color:blue;
+color:black;
+border-radius:10px;
+width:200px;
+height:60px;
+text-align:center;
+font-family:vadana;
+}
+
+</style>
+
+<center><h1 style="color:red;">You dont have enough funds for purchase</h1>
+<h4 style="color:white;">Your Wallet Balance is</h4><p></br>{{request.user.profile.bonus}}$</p>
+<a style="color:white;" href="/mywallet">Add Money to Wallet</a></br></br></center>
+{%endblock%}

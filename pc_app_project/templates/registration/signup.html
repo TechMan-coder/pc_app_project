@@ -1,0 +1,111 @@
+{%load crispy_forms_tags%}
+{%load static%}
+<html>
+<title>signup Page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=yes">
+<meta charset="UTF-8">
+
+<link rel="stylesheet" href="{%static 'static.css'%}">
+
+<style>
+
+.asteriskField {
+  display: none;
+}
+
+.ul {
+display:none;
+text-decoration:none;
+}
+
+body{
+  background-image: url('/static/goods1.jpeg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+
+
+
+body {
+background-color:lightgray;
+}
+
+button{
+color:black;
+background-color:#375BDC;
+font-size:20px;
+border-radius:8px;
+font-family:vadana;
+}
+
+
+input[type=text], select {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color:red;
+}
+
+input[type=password], select {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color:red;
+  
+
+}
+input[type=password], select {
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  text-align: center;
+  color:red;
+
+}
+
+h1{
+font-family:vadana;
+}
+
+p {
+  font-size:8px,
+}
+
+a {
+  background-color:purple;
+  text-decoration:none;
+  border-radius:5px;
+}
+</style>
+</head>
+
+<body>
+<center>
+<div class="topnav">
+<h1 style="color:black;">Signup an Account</h1>
+</div></br></br>
+
+<form method="post" class="">
+{%csrf_token%}
+<div class="mycard">
+{{form | crispy}}
+</div>
+<button type="submit">Signup</button>
+</form>
+<p style="color:black;">Have an account? <a style="color:white;" href="/accounts/login/">Login</a></p></br>
+</center>
+</body>
+</html>

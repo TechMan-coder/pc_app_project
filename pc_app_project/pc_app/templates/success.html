@@ -1,0 +1,43 @@
+{%extends 'base.html'%}
+
+{%block title%}success{%endblock%}
+
+{%block content%}
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+<style>
+body{
+  background-color:black;
+  background-image: url('/static/giff.jpeg');
+  background-repeat: no-repeat;
+  background-size: 100% 25%;
+  background-attachment:fixed;
+
+}
+
+img {
+  border-radius:20px;
+}
+
+a {
+  text-decoration:none;
+  font-size:12px;
+  color:white;
+  background-color:purple;
+  border-radius:5px;
+}
+
+p {
+  font-size:24px;
+  color:white;
+  background-color:purple;
+  display:table;
+  border-radius:5px;
+
+
+}
+</style>
+<center><h5 style="color:white;">Order Placed Successfully, Thanks.</br></h5>
+<p><a href="/account">Home</a></p>
+</center>
+{%endblock%}

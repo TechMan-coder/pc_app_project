@@ -1,0 +1,29 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+{%if products%}
+    {%for product in products%}
+        <div class="topnav">
+        <h1 style="color:gold;">{{product.name}}</h1>
+        <p style="color:black;">{{product.description | safe}}</p>
+        <a href="/" style="background-color:white;"><img src="{{product.img.url}}" alt="avarta" height="250" width="250"></a></br></br>
+        <center><h5>₦ {{product.price}}</h5></center>
+        </div></br></br>
+    {%endfor%} 
+{%else%}
+    <center><h1 style="color:red;">No query found</h1><c/enter>
+{%endif%}
+</center>
+
+{%endblock%}
